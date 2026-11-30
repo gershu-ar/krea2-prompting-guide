@@ -15,7 +15,7 @@
 
 > Notice: This is NOT the final version. This guide is being fact-checked, expanded and corrected one chapter at the time. You fill find errors / imprecisions until the process is completed.  I appreciate the patience, this is the work of an enthusiast, not an expert.
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__01007_.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__01007_.png)
+[![](Guide-Images/K2__01007_.png)](Guide-Images/K2__01007_.png)
 
 *Rendered using Krea 2 NSFW [FinePorn](#foot-notes--qa--recommended-models) checkpoint on [ComfyUI](https://github.com/comfy-org/ComfyUI "ComfyUI") portable v0.36.0, revealing model's capacity to generate comic-like illustrations*<br>*Original PNG with workflow embedded*
 
@@ -50,14 +50,14 @@ Disclaimer: There are probably a ton of errors in this article.  Suggestions are
 
 ## The 101
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/qwen_prompting_text2image_pipeline.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/qwen_prompting_text2image_pipeline.png)
+[![](Guide-Images/qwen_prompting_text2image_pipeline.png)](Guide-Images/qwen_prompting_text2image_pipeline.png)
 
 <details>
 <summary>A pure Krea 2 text-2-image pipeline flow visualized - Generated with Copilot - Click here to view the prompt used</summary>
 -----------------------------------------------------------<br>
 
 Microsoft [Copilot](https://copilot.com/), with image generation option activated, automatic thinking mode.<br>
-Version unknown - Microsoft does not releases Copilot versioning.<br>
+Version unknown - Copilot did not release its versioning on this test.<br>
 -----------------------------------------------------------<br>
 Prompt:<br>
 -----------------------------------------------------------<br>
@@ -113,7 +113,7 @@ Knowledge gathered and examples rendered on a local setup:  Windows 11 25H2, iCo
 > `bf16`, `int8`, `nf4`, ... at the [very end](#foot-notes--qa--recommended-models "very end") of this guide the appropriate quantization model for your GPU/s is suggested.
 
 
-Also, for your convenience, [you can get here](https://github.com/gershu-ar/gershu-ar/blob/main/articles/workflows/Purist%20Krea%202.json "you can get here") a **simple, purist Qwen / Krea 2 ComfyUI workflow** in case you feel like testing prompts as you read along. Just hit the three dots, select _Download_, and drag the `.json` file straight into your ComfyUI canvas.
+Also, for your convenience, [you can get here](Workflows/Purist%20Krea%202.json "you can get here") a **simple, purist Qwen / Krea 2 ComfyUI workflow** in case you feel like testing prompts as you read along. Just hit the three dots, select _Download_, and drag the `.json` file straight into your ComfyUI canvas.
 
 The workflow is based on the [official Comfy](https://comfy.org/workflows/11657ed32877-11657ed32877/ "official Comfy") `text 2 image` (t2i) workflow, using *Nodes 2.0* format. We're going [Amish](https://amishamerica.com/do-amish-use-technology/) on this one:
 
@@ -131,7 +131,7 @@ You can, of course, arrange the workflow as you please. **That's the beauty of C
 
 <img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/e9d50649-fc10-4e65-9d2d-06ab7c23b5d8" />
 
-*A Qwen / Krea 2 [purist ComfyUI workflow](https://github.com/gershu-ar/gershu-ar/blob/main/articles/workflows/Purist%20Krea%202.json) with generation preview, the auxiliary nodes are comfortable set in a subgraph.*
+*A Qwen / Krea 2 [purist ComfyUI workflow](Workflows/Purist%20Krea%202.json) with generation preview, the auxiliary nodes are comfortable set in a subgraph.*
 <br><br>
 
 ***NSFW .... wait...? Am I here to learn how to create porn?***
@@ -222,7 +222,7 @@ Now let's prompt for a simple scene:
     Textures: Realistic skin.
 
 Ouput:
-[![](https://github.com/gershu-ar/gershu-ar/blob/f38b44276cb19ce55d3e168fa9f2667890301ddc/articles/img/878310eda7fcc06262d6c2c7bd3a1530.png)](https://github.com/gershu-ar/gershu-ar/blob/f38b44276cb19ce55d3e168fa9f2667890301ddc/articles/img/878310eda7fcc06262d6c2c7bd3a1530.png)
+[![](Guide-Images/878310eda7fcc06262d6c2c7bd3a1530.png)](Guide-Images/878310eda7fcc06262d6c2c7bd3a1530.png)
 *Rendered using NSFW [FinePorn](#foot-notes--qa--recommended-models) checkpoint - Original PNG with workflow embedded*
 
 **EXAMPLE**<br>
@@ -231,7 +231,7 @@ Slightly modifying the same scene by adding `Dog is setting paws on Man` (only c
     Action: Man is walking Dog on the pathway. Dog is setting paws on Man.
     
 Output:
-[![](https://github.com/gershu-ar/gershu-ar/blob/f38b44276cb19ce55d3e168fa9f2667890301ddc/articles/img/5f38dbf7652fb661decd3cef2d09fd50.png)](https://github.com/gershu-ar/gershu-ar/blob/f38b44276cb19ce55d3e168fa9f2667890301ddc/articles/img/5f38dbf7652fb661decd3cef2d09fd50.png)
+[![](Guide-Images/5f38dbf7652fb661decd3cef2d09fd50.png)](Guide-Images/5f38dbf7652fb661decd3cef2d09fd50.png)
 *Rendered using NSFW [FinePorn](#foot-notes--qa--recommended-models) model - Original PNG with workflow embedded*
 
 After contextualizing the scene, Krea 2 *filled the blanks* and presented the situation with accuracy, even repeating the (kind of the same) same background and general scenery.  **Prioritizing the big picture over small details**, and this is where you come in.  The details.
@@ -292,7 +292,7 @@ Here's a simple example of 2 (two) characters interacting in an unlikely real-li
     Realistic skin, realistic fur, realistic hair.
     [/TEXTURES]
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00289_.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00289_.png)
+[![](Guide-Images/K2__00289_.png)](Guide-Images/K2__00289_.png)
 ***"Oh, little Whiskers loves his watermelon"***<br>
 *Rendered using NSFW [FinePorn v5](#foot-notes--qa--recommended-models) checkpoint - Original PNG with workflow embedded*
 
@@ -523,7 +523,7 @@ Let's start with a simple setup by implementing two simple prompt modifications 
 
 **Produces exactly that**. The more you describe the medium (paper, sign, wall advertising, graph, etc.) the more realistic it will be:
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/f38b44276cb19ce55d3e168fa9f2667890301ddc/articles/img/0bc8527e11b8cbf13a8c445e639a1d9e.png)](https://github.com/gershu-ar/gershu-ar/blob/f38b44276cb19ce55d3e168fa9f2667890301ddc/articles/img/0bc8527e11b8cbf13a8c445e639a1d9e.png)
+[![](Guide-Images/0bc8527e11b8cbf13a8c445e639a1d9e.png)](Guide-Images/0bc8527e11b8cbf13a8c445e639a1d9e.png)
 *Rendered using NSFW [FinePorn](#foot-notes--qa--recommended-models) checkpoint - Original PNG with workflow embedded*
 
 The shown example is crude and hasty at best, but illustrates simply how **easily you can add text** to any level of customization and simplicity or complexity you require.
@@ -577,7 +577,7 @@ A prompt for a full note, "handwritten" style:
 *Produces a note dubiously signed by a Mr. Washington:*
 <br><br>
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00056_.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00056_.png)
+[![](Guide-Images/K2__00056_.png)](Guide-Images/K2__00056_.png)
 *Rendered using NSFW [Gonzalomo v4.0](#foot-notes--qa--recommended-models) checkpoint - Original PNG with workflow embedded*
 
 Notice in the prompting the amount of stress some words required to be renderer appropriately.  
@@ -586,7 +586,7 @@ Output size also matters: If your render requires extensive, precise text, keep 
 
 Despite the render was generated with NSWF [Gonzalomo v4.0](#foot-notes--qa--recommended-models) model, due credit goes to official Krea 2 in the understanding the base text training looks like undeniably related:
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/comparison.jpg)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/comparison.jpg)
+[![](Guide-Images/comparison.jpg)](Guide-Images/comparison.jpg)
 *Left: Rendered using NSFW [Gonzalomo v4.0](#foot-notes--qa--recommended-models) checkpoint - Right: Hastily rendered using Official Krea 2 Turbo model*
 
 The tests run with all the models mentioned in the guide were equally satisfactory showing similar outputs with the same rendering mistakes on the same words, evidencing a relation to the same base training model/s.
@@ -610,7 +610,7 @@ Appending a new module to the sample prompt:
 
 The ouput:
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00896_.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00896_.png)
+[![](Guide-Images/K2__00896_.png)](Guide-Images/K2__00896_.png)
 
 *Rendered using NSFW [Gonzalomo](#foot-notes--qa--recommended-models) checkpoint - Original PNG with workflow embedded*
 
@@ -622,7 +622,7 @@ It *filled the gap* (overlay's extra graphics/text) with **gibberish** but that'
 
 You can also generate full sized graphics easily:
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00902_.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/K2__00902_.png)
+[![](Guide-Images/K2__00902_.png)](Guide-Images/K2__00902_.png)
 *Rendered using NSFW [Sick Ollie](#foot-notes--qa--recommended-models) checkpoint. - Original PNG file with workflow embedded.*
 
 If you're a movie fan or a +40 years old you'll recognize the poster style almost instantly.  Zero challenge in rendering it... except for the word *enchantment*, **all models struggled** with that word, and they all rendered it "Enachantenent".
@@ -970,7 +970,7 @@ $$\mathrm{Result} = A + \mathrm{CFG} \times (B - A)$$
 SDXL felt like doing brain surgery with a jackhammer.
 Qwen / Krea 2 are closer to Star Wars: ahead of its time and to succeed just make sure the **two proton torpedoes** go **into the two meters wide thermal exhaust port located in the station’s meridian trench**.<br><br>Remember: **Detail** + **the proper set of tools** beat Empires.<br><br>Beam me up, Scotty.
 
-[![](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/NutshellingIt_V2_K2__00361_.png)](https://github.com/gershu-ar/gershu-ar/blob/main/articles/img/NutshellingIt_V2_K2__00361_.png)
+[![](Guide-Images/NutshellingIt_V2_K2__00361_.png)](Guide-Images/NutshellingIt_V2_K2__00361_.png)
 
 *Rendered using NSFW [FinePorn V4](#foot-notes--qa--recommended-models) checkpoint - Original PNG with workflow embedded*
 
