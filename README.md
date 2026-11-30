@@ -1031,7 +1031,7 @@ On it.  Checking, adding content and improving format constantly.  ~~I find mark
 
 -----
 
-*[The Totally Unrequested Prompting Guide](https://github.com/gershu-ar/gershu-ar/blob/main/articles/qwen-sequences.md) for Qwen / Krea 2 on ComfyUI* was created and is maintained by [gershu](https://gershu.ar).<br>
+*[The Totally Unrequested Prompting Guide](https://github.com/gershu-ar/krea2-prompting-guide) for Qwen / Krea 2 on ComfyUI* was created and is maintained by [gershu](https://gershu.ar).<br>
 
 -----
 
